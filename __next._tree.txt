@@ -22,4 +22,4 @@
 :HL["https://i.pravatar.cc/80?img=5","image"]
 :HL["https://i.pravatar.cc/80?img=6","image"]
 :HL["/boxes.webp","image"]
-0:{"buildId":"o8M7tAapcy6tOTm81LbXk","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"--F99GGifr7jXM_X9thcE","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
